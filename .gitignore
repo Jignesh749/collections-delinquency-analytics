@@ -1,0 +1,5 @@
+*.csv
+output/
+__pycache__/
+.pytest_cache/
+spark-warehouse/
