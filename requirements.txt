@@ -1,0 +1,7 @@
+pyspark>=3.5
+duckdb>=1.0
+pandas>=2.0
+scikit-learn>=1.4
+plotly>=5.0
+matplotlib>=3.8
+pytest>=8.0
